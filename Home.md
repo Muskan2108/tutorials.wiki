@@ -1,3 +1,3 @@
-This is the website about dogs..
+This is a website about dogs..
 
 Any enhancement is welcomed..
